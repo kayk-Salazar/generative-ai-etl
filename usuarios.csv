@@ -1,0 +1,5 @@
+id,nome,idade,area,nivel,dificuldade
+
+1,João,19,Backend,Iniciante,Lógica
+2,Ana,27,Data Science,Intermediário,Estatística
+3,Carlos,22,Frontend,Iniciante,JavaScript
